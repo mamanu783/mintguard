@@ -1,0 +1,10 @@
+{
+  "name": "mintguard",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r typecheck",
+    "dev": "pnpm --filter web dev"
+  }
+}
