@@ -17,7 +17,7 @@ An AI coding agent (Claude Code) built MintGuard from a written product descript
 
 ## How the interface was made
 
-The owner chose a reference design as a mood board for the look: its type pairing, palette, spacing, card and button styles. An AI coding session then built the interface from the project's own UI research (what each page shows, in what order, the two key visuals and every message) in that style, writing its own components rather than copying the reference. The session checked every colour pair's contrast with a script, ran three read-only attack simulations against the live testnet contracts to confirm the exact errors the public page shows, and looked at screenshots of every page at desktop and phone width.
+The owner chose a free Figma Community design, “alliatus — Curated Mastermind Circle”, as a mood board for the look: its type pairing, palette, spacing, card and button styles. An AI coding session then built the interface from the project's own UI research (what each page shows, in what order, the two key visuals and every message) in that style, writing its own components rather than copying the reference. The session checked every colour pair's contrast with a script, ran three read-only attack simulations against the live testnet contracts to confirm the exact errors the public page shows, and looked at screenshots of every page at desktop and phone width.
 
 ## What people did
 

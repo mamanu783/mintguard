@@ -94,6 +94,7 @@ Two-stage QCAI audit (EVM/Solidity setting): reports in [`docs/audit/`](docs/aud
 
 The interface is a calm, editorial ledger: Playfair Display headlines, Plus Jakarta Sans text, near-black ink on off-white paper, and one warm gold for highlights. Status colours are fixed (green verified, amber waiting, copper warning, red refused) and always come with an icon and words. Every text colour pair meets WCAG 2.2 AA (4.5:1) and every meaningful non-interface pair 3:1; the pairs are computed by a script, not estimated.
 
+- Original design: the look is adapted from “alliatus — Curated Mastermind Circle”, a free design from the Figma Community.
 - Fonts: [Playfair Display](https://github.com/clauseggers/Playfair-Display) (The Playfair Display Project Authors), [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans) (The Plus Jakarta Sans Project Authors) and [IBM Plex Mono](https://github.com/IBM/plex) (IBM), all under the SIL Open Font License 1.1, self-hosted through the Fontsource packages `@fontsource-variable/playfair-display`, `@fontsource-variable/plus-jakarta-sans` and `@fontsource/ibm-plex-mono` 5.3.0. The page makes no request to a font CDN.
 - Icons: [Lucide](https://lucide.dev) via `lucide-react` 1.86.0 (ISC).
 - Styling: [Tailwind CSS](https://tailwindcss.com) 4.3.5 with its official Vite plugin `@tailwindcss/vite` (MIT).
